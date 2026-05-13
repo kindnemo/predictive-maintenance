@@ -1,0 +1,22 @@
+# =============================================================================
+# requirements.txt — Stage 2 AI Analytical Engine
+# =============================================================================
+
+# --- Core ---
+pandas>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+
+# --- Deep Learning ---
+torch>=2.1.0
+torchvision>=0.16.0
+
+# --- Survival Analysis ---
+lifelines>=0.27.0
+
+# --- Kafka (same version as Stage 1) ---
+confluent-kafka>=2.3.0
+
+# --- Testing ---
+pytest>=7.4.0
+pytest-mock>=3.11.0

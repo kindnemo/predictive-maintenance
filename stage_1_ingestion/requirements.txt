@@ -1,0 +1,27 @@
+# =============================================================================
+# requirements.txt — Stage 1 Ingestion Module Dependencies
+# AI Predictive Hardware Maintenance System
+# =============================================================================
+
+# --- Core runtime ---
+psutil>=5.9.0              # CPU, memory, disk, fan, temperature sensors
+confluent-kafka>=2.3.0     # Apache Kafka producer (librdkafka binding)
+
+# --- S.M.A.R.T. data collection ---
+# pySMART>=1.3.0           # S.M.A.R.T. attribute parsing (recommended)
+                           # Requires: apt install smartmontools
+
+# --- NVIDIA GPU telemetry ---
+# pynvml>=11.5.0           # NVIDIA Management Library Python bindings
+                           # Requires: CUDA driver installed
+
+# --- Vibration sensor (I2C ADXL345 accelerometer) ---
+# smbus2>=0.4.3            # I2C bus access for hardware sensors
+                           # Only needed on edge nodes with physical accelerometer
+
+# --- Testing ---
+pytest>=7.4.0
+pytest-mock>=3.11.0
+
+# --- Development utilities ---
+python-dotenv>=1.0.0       # Load .env file into os.environ
