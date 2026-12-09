@@ -33,6 +33,12 @@ from typing import Optional
 
 import psutil
 
+# ``psutil.sensors_temperatures`` is not exposed by every platform build
+# (notably Windows). Keep a callable stub so collectors and downstream tests
+# can use the same graceful-fallback path everywhere.
+if not hasattr(psutil, "sensors_temperatures"):
+    psutil.sensors_temperatures = lambda: {}  # type: ignore[attr-defined]
+
 from schema.payload import (
     ComponentType,
     EnvironmentMetrics,

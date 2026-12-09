@@ -1,0 +1,42 @@
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+# Local Python environments
+.venv/
+venv/
+ENV/
+
+# Local environment variables and secrets; keep example templates
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Runtime databases, telemetry, logs, and dead-letter output
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.jsonl
+logs/
+
+# Locally generated model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
