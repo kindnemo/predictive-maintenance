@@ -1,6 +1,6 @@
 # Predictive Maintenance | Fleet Operations
 
-An end-to-end predictive maintenance demo for collecting hardware telemetry, estimating asset health, and reviewing maintenance risk in a web dashboard.
+An end-to-end predictive maintenance pipeline for collecting hardware telemetry, estimating asset health, and reviewing maintenance risk in a web dashboard.
 
 [Overview](#overview) · [Screenshots](#screenshots) · [Quick start](#quick-start) · [Architecture](#architecture) · [API](#api) · [Tests](#tests)
 
