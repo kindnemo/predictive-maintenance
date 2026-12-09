@@ -1,4 +1,4 @@
-# PredictAI | Fleet Operations
+# Predictive Maintenance | Fleet Operations
 
 An end-to-end predictive maintenance demo for collecting hardware telemetry, estimating asset health, and reviewing maintenance risk in a web dashboard.
 
